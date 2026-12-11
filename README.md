@@ -1,4 +1,4 @@
-<img width="690" height="340" alt="person_age" src="https://github.com/user-attachments/assets/a4286b29-a784-41cf-9127-8b32f6b75b98" />
+
 # Loan Approval Prediction - DATA 3402
 
 This project uses logistic regression to predict loan status using data from the [Kaggle Loan Approval Prediction competition](https://www.kaggle.com/competitions/playground-series-s4e10).
