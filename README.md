@@ -42,6 +42,10 @@ The histogram findings are summarized below. The full plots are available in the
 | Loan-to-income ratio (`loan_percent_income`) | Class 1 generally has higher values than class 0 | More informative |
 | Applicant age (`person_age`) | The two classes have very similar distributions | Less informative |
 
+<img width="690" height="340" alt="person_age" src="https://github.com/user-attachments/assets/48b77aeb-b597-4867-88de-2144382c9317" />
+<img width="690" height="340" alt="loan_percent_income" src="https://github.com/user-attachments/assets/b81c267a-ecb3-485a-9100-0ff6ec779e51" />
+
+
 
 The numerical feature summary below reports the observed ranges and the number of potential outliers identified by the IQR rule. These observations were retained.
 
