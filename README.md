@@ -131,7 +131,7 @@ Logistic regression performs better than the baseline, and the validation and ho
 1. Download `train.csv`, `test.csv` and `sample_submission.csv` from the [Kaggle data page](https://www.kaggle.com/competitions/playground-series-s4e10/data).
 2. Put the three CSV files together in the notebook folder, the `data/` folder, or `/content` if using Google Colab.
 3. Install the required packages using `pip install -r requirements.txt`, or use Google Colab.
-4. Open `Loan_Approval_DATA3402_Submission.ipynb` and run all cells in order.
+4. Open `Loan Approval Prediction - DATA 3402.ipynb` and run all cells in order.
 5. The notebook displays the plots, saves summary files and generates `submission.csv`.
 
 The raw Kaggle data is not included in this repository.
@@ -140,7 +140,7 @@ The raw Kaggle data is not included in this repository.
 
 | File | Description |
 |---|---|
-| `Loan_Approval_DATA3402_Submission.ipynb` | Complete project code |
+| `Loan Approval Prediction - DATA 3402.ipynb` | Complete project code |
 | `requirements.txt` | Required Python packages |
 | `.gitignore` | Keeps local data and generated files out of Git |
 
